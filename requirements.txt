@@ -1,0 +1,2 @@
+pyserial>=3.5
+click>=8.0.0
